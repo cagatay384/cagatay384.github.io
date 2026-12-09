@@ -98,3 +98,21 @@
     });
   });
 })();
+
+// ===== Collapsible certificates =====
+(function () {
+  const grid = document.querySelector(".cert-grid[data-collapsible]");
+  const btn = document.querySelector(".cert-more");
+  if (!grid || !btn) return;
+  const total = grid.querySelectorAll(".cert").length;
+  if (total <= 8) return;
+  grid.classList.add("collapsed");
+  btn.hidden = false;
+  btn.textContent = `Show all ${total} certificates`;
+  btn.addEventListener("click", () => {
+    const open = grid.classList.toggle("collapsed") === false;
+    btn.setAttribute("aria-expanded", String(open));
+    btn.textContent = open ? "Show fewer" : `Show all ${total} certificates`;
+    if (!open) grid.scrollIntoView({ block: "start" });
+  });
+})();

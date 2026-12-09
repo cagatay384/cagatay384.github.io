@@ -812,3 +812,22 @@ a {
 .cert.club .badge { background: var(--lavender); color: var(--ink); }
 div.cert .date::after { content: none; }
 div.art-card { cursor: default; }
+
+/* private project row (no public repo) */
+.proj-private { cursor: default; }
+
+/* collapsible certificate grid */
+.cert-grid.collapsed .cert:nth-child(n+9) { display: none; }
+.cert-more {
+  margin-top: 24px;
+  padding: 14px 24px;
+  border: 1px solid var(--ink);
+  border-radius: var(--r-pill);
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 12px; letter-spacing: .1em; text-transform: uppercase;
+  cursor: pointer;
+  transition: background .2s ease, color .2s ease;
+}
+.cert-more:hover { background: var(--ink); color: var(--paper); }

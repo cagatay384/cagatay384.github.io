@@ -804,3 +804,11 @@ a {
   .write-row .cat { display: none; }
   .resume { padding: 90px var(--page-pad); }
 }
+
+/* extra cert issuer colour + non-link art cards */
+.cert.btk .badge  { background: var(--lime); color: var(--ink); }
+.cert.kg .badge   { background: var(--tomato); color: var(--paper); }
+.cert.tc .badge   { background: var(--ink); color: var(--paper); }
+.cert.club .badge { background: var(--lavender); color: var(--ink); }
+div.cert .date::after { content: none; }
+div.art-card { cursor: default; }
